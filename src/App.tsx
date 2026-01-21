@@ -27,7 +27,7 @@ const { width, height } = useWindowSize()
       <div style={{}}>
         <h1>It's Okay :)</h1>
         <p className="read-the-docs">
-          We can’t force them to choose us.
+          We can’t force anyone to choose us.
         </p>
       </div>
     </>
